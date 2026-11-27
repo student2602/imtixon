@@ -1,0 +1,57 @@
+.footer-top {
+    background: #495567;
+    color: white;
+    padding: 65px 0;
+}
+
+.footer-top .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-top h2 {
+    font-size: 32px;
+}
+
+.stores {
+    display: flex;
+    gap: 12px;
+}
+
+.store {
+    background: white;
+    color: #495567;
+    padding: 13px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.footer-bottom {
+    background: #333e4e;
+    padding: 25px 0;
+}
+
+.footer-bottom .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.footer-bottom .logo {
+    color: white;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 25px;
+    margin-right: auto;
+}
+
+.footer-nav a {
+    color: #939caa;
+    text-decoration: none;
+    font-size: 13px;
+}

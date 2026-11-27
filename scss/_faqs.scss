@@ -1,0 +1,83 @@
+
+.faqs {
+    padding: 60px 0 90px;
+}
+
+.faqs__title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 55px;
+}
+
+.faqs__body {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+.faqs__body-title {
+    font-size: 22px;
+}
+
+.faqs__list {
+    list-style: none;
+}
+
+.faqs__item {
+    background: #f2f5fa;
+    padding: 22px;
+    margin-bottom: 12px;
+    position: relative;
+    transition: .3s;
+}
+
+.faqs__item:hover {
+    background: #fff4dc;
+}
+
+.faqs__input {
+    position: absolute;
+    opacity: 0;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+}
+
+.faqs__item-title {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    padding-right: 25px;
+}
+
+.faqs__item-title::after {
+    content: "⌄";
+    position: absolute;
+    right: 22px;
+    top: 17px;
+    color: #fcb72b;
+    font-size: 20px;
+}
+
+.faqs__answer {
+    display: none;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 18px;
+    color: #495567;
+}
+
+.faqs__input:checked ~ .faqs__answer {
+    display: block;
+}
+
+.faqs__input:checked + .faqs__item-title::after {
+    content: "⌃";
+}

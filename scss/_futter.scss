@@ -1,0 +1,56 @@
+.feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    padding: 90px 0;
+    position: relative;
+}
+
+.feature img {
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: relative;
+    z-index: 2;
+}
+
+.feature-text {
+    flex: 1;
+    z-index: 2;
+}
+
+.feature h2 {
+    font-size: 32px;
+    margin-bottom: 22px;
+    line-height: 1.1;
+}
+
+.feature p {
+    color: #939caa;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+.circle {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: #e8eff8;
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.circle-right {
+    right: -220px;
+}
+
+.circle-left {
+    left: -220px;
+}
+

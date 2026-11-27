@@ -1,0 +1,15 @@
+.intro {
+    height: 200px;
+    background:
+    linear-gradient(#49556799,#49556799),
+    url('../img/shaxar.png');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
